@@ -1,0 +1,8 @@
+model,MAE,MAPE%,MedAPE%,MAE_clean,MAPE_clean%
+baseline,157.39,6.73,4.15,105.72,4.49
+ridge_no_time_features,120.04,5.14,2.58,67.9,2.86
+ridge_FINAL,91.16,3.95,1.4,38.73,1.62
+lgbm,99.74,4.31,1.71,47.37,1.99
+ridge_lgbm_blend,92.95,4.03,1.46,40.51,1.7
+ridge_no_market_index,151.39,6.59,4.06,99.92,4.22
+ridge_with_quote_signal,124.77,5.74,2.93,72.73,3.47
